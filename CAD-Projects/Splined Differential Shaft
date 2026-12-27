@@ -1,0 +1,31 @@
+# Splined Differential Shaft
+
+## Project Overview
+This project features a 3D CAD model of a stepped cylindrical differential shaft, incorporating a splined drive end, retention grooves, and keyway geometry.
+
+The component is designed to represent a mechanical drivetrain shaft used in automotive power transmission systems.
+
+## Project Classification
+- **Category:** Drivetrain / Mechanical CAD
+- **Discipline:** Automotive Engineering
+- **Component:** Splined Differential Shaft
+- **CAD Software:** SolidWorks
+
+## Key Features
+- Stepped cylindrical shaft geometry.
+- Splined drive-end configuration.
+- Retention grooves.
+- Keyway geometry.
+
+## Files
+- `differential-splined-shaft_v1.sldprt` – Original SolidWorks part file.
+- `differential-splined-shaft_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Automotive drivetrain modeling.
+- Differential assembly representation.
+- Mechanical power transmission design.
+- CAD-based component visualization.
+
+## Project Status
+Completed CAD model.

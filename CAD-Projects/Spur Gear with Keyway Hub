@@ -1,0 +1,32 @@
+# Spur Gear with Keyway Hub
+
+## Project Overview
+This project features a 3D SolidWorks CAD model of an external spur gear with a stepped central bore, integral hub, and internal keyway slot.
+
+The model represents a mechanical power transmission component designed to illustrate gear geometry and shaft coupling through a keyed hub connection.
+
+## Project Classification
+- **Category:** Mechanical Power Transmission CAD
+- **Discipline:** Mechanical Engineering
+- **Component:** Spur Gear with Keyway Hub
+- **CAD Software:** SolidWorks
+
+## Key Features
+- External spur gear teeth.
+- Stepped central bore.
+- Integral cylindrical hub.
+- Internal keyway slot.
+- Mechanical shaft-coupling geometry.
+
+## Files
+- `spur-gear-keyway_v1.sldprt` – Original SolidWorks part file.
+- `spur-gear-keyway_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Mechanical power transmission.
+- Gearbox design and modeling.
+- Shaft and gear coupling systems.
+- Mechanical component visualization.
+
+## Project Status
+Completed CAD model.

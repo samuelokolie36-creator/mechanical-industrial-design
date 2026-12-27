@@ -1,0 +1,22 @@
+# Spiral Induction Coil
+
+## Project Overview
+This project features a 3D CAD model of a flat spiral induction heating coil with a straight lead terminal. The model is developed for electrical and thermal assembly representation.
+
+## Project Classification
+- **Category:** Electrical / Thermal CAD Component
+- **Discipline:** Mechanical and Industrial Design
+- **Component:** Induction Heating Coil
+- **CAD Software:** SolidWorks
+
+## Files
+- `spiral-induction-coil_v1.sldprt` – Original SolidWorks part file.
+- `spiral-induction-coil_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Induction heating system design.
+- Electrical and thermal assembly modeling.
+- Mechanical component visualization.
+
+## Project Status
+Completed CAD model.

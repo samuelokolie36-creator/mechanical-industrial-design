@@ -1,0 +1,32 @@
+# Inline Crankshaft and Piston Assembly
+
+## Project Overview
+This project features a SolidWorks mechanical assembly (Assem2) consisting of a multi-throw crankshaft, connecting rod, and single piston head.
+
+The assembly represents key components of an internal combustion engine's reciprocating mechanism, demonstrating the mechanical relationship between the crankshaft and piston assembly.
+
+## Project Classification
+- **Category:** Automotive / Engine Internals Assembly
+- **Discipline:** Mechanical and Automotive Engineering
+- **Component:** Crankshaft and Piston Assembly
+- **CAD Software:** SolidWorks
+
+## Key Features
+- Multi-throw crankshaft geometry.
+- Connecting rod component.
+- Single piston head.
+- Integrated mechanical assembly.
+- Representation of a reciprocating engine mechanism.
+
+## Files
+- `crankshaft-piston-assembly_v1.sldasm` – Original SolidWorks assembly file.
+- `crankshaft-piston-assembly_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Internal combustion engine modeling.
+- Automotive engine component visualization.
+- Mechanical assembly design.
+- Study of crankshaft and piston mechanisms.
+
+## Project Status
+Completed CAD assembly.

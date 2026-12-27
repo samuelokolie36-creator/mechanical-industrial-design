@@ -1,0 +1,32 @@
+# 3-Into-1 Exhaust Manifold
+
+## Project Overview
+This project features a 3D CAD model of a three-cylinder exhaust manifold designed with a 3-into-1 configuration. The assembly consists of multiple exhaust tubes converging into a triangular collector, with mounting flanges for engine exhaust port connections.
+
+The model was developed in SolidWorks to represent an automotive engine exhaust system component.
+
+## Project Classification
+- **Category:** Automotive / Engine Systems CAD
+- **Discipline:** Mechanical and Automotive Engineering
+- **Component:** 3-Into-1 Exhaust Manifold
+- **CAD Software:** SolidWorks
+
+## Key Features
+- Three individual exhaust runner tubes.
+- 3-into-1 collector configuration.
+- Triangular collector geometry.
+- Engine exhaust port mounting flanges.
+- Multi-component assembly design.
+
+## Files
+- `3-into-1-exhaust-manifold_v1.sldasm` – Original SolidWorks assembly file.
+- `3-into-1-exhaust-manifold_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Automotive exhaust system design.
+- Engine component visualization.
+- Exhaust manifold assembly modeling.
+- Mechanical design and engineering analysis.
+
+## Project Status
+Completed CAD model.

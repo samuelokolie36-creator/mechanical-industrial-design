@@ -1,0 +1,32 @@
+# Helical Bevel Pinion Gear
+
+## Project Overview
+This project features a 3D SolidWorks CAD model of an integrated helical bevel gear and stepped pinion shaft.
+
+The model incorporates swept tooth geometry and a stepped shaft configuration, representing a mechanical power transmission component used in gear-driven systems.
+
+## Project Classification
+- **Category:** Mechanical Power Transmission CAD
+- **Discipline:** Mechanical Engineering
+- **Component:** Helical Bevel Pinion Gear
+- **CAD Software:** SolidWorks
+
+## Key Features
+- Helical bevel gear tooth geometry.
+- Integrated pinion shaft.
+- Stepped cylindrical shaft configuration.
+- Swept gear tooth features.
+- Unified mechanical component design.
+
+## Files
+- `helical-bevel-pinion-gear_v1.sldprt` – Original SolidWorks part file.
+- `helical-bevel-pinion-gear_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Mechanical power transmission.
+- Gearbox and transmission system modeling.
+- Bevel gear mechanism design.
+- Mechanical component visualization.
+
+## Project Status
+Completed CAD model.

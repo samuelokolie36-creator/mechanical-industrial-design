@@ -1,0 +1,34 @@
+# Twisted-Blade Fan / Impeller
+
+## Project Overview
+This project features a 3D SolidWorks CAD model of a multi-blade axial fan rotor labelled "FAN".
+
+The design incorporates multiple curved and twisted blades with lofted airfoil-like geometry, arranged around a central hub with a conical spinner. The model represents an axial-flow rotor designed for aerodynamic airflow applications.
+
+## Project Classification
+- **Category:** Aerodynamics / Turbomachinery CAD
+- **Discipline:** Mechanical Engineering
+- **Component:** Twisted-Blade Fan / Impeller
+- **CAD Software:** SolidWorks
+
+## Key Features
+- Multi-blade axial rotor configuration.
+- Curved and twisted blade geometry.
+- Lofted airfoil-like blade profiles.
+- Central cylindrical hub.
+- Conical hub spinner.
+- Integrated rotor design.
+
+## Files
+- `twisted-blade-fan_v1.sldprt` – Original SolidWorks part file.
+- `twisted-blade-fan_render.png` – Visual preview of the 3D model.
+
+## Applications
+- Axial fan design and modeling.
+- Aerodynamic component visualization.
+- Turbomachinery design exploration.
+- Airflow system development.
+- Mechanical component design.
+
+## Project Status
+Completed CAD model.
